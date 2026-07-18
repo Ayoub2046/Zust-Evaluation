@@ -1,0 +1,95 @@
+========================================
+  DATA ANALYSIS REPORT
+  Student Perception Evaluation Form
+========================================
+
+Source: Data Analysis - Student Peception Evaluation Form (1).xlsx
+Date: 2026-07-14
+
+--- FILE OVERVIEW ---
+Total sheets: 19
+Sheets with data: 17
+Total rows extracted: 1328
+Duplicates removed: 91
+Unique students: 1237
+
+--- FACULTIES (Normalized) ---
+1. Faculty of Health Sciences: 463
+2. Faculty of Computer and Information Science: 283
+3. Faculty of Business and Management Science: 227
+4. Faculty of Agricultural Sciences: 55
+5. Faculty of Engineering: 11
+6. Faculty of Coputar Information  and management Science: 6
+7. others: 1
+8. Othar Faculty: 1
+
+Total faculties: 8
+Total students: 1047
+
+--- DEPARTMENTS/PROGRAMS PER FACULTY ---
+
+Faculty of Health Sciences (380 students):
+  - Nursing: 88
+  - Midwifery: 87
+  - Public Health: 61
+  - Nutrition: 59
+  - Medical Laboratory: 36
+  - Midiwifery: 10
+  - Nursin: 6
+  - Dpertment of public Health: 5
+  - Department of medical laboratory: 4
+  - Department of nursing: 4
+  - Department of nutration: 4
+  - Fuculty Helth: 3
+  - Medicine: 2
+  - medical labarotory: 2
+  - Department Of Midwifery: 2
+  - Department Of Nursing: 2
+  - Medicience: 1
+  - Narsing: 1
+  - Public Administration: 1
+  - midicine and surgery: 1
+  - medical surgery: 1
+
+Faculty of Computer and Information Science (250 students):
+  - Information Technology: 236
+  - Department of Information technology: 8
+  - Business Administration: 2
+  - Department of medical laboratory: 1
+  - Midwifery: 1
+  - Networking: 1
+  - cypersecurity: 1
+
+Faculty of Business and Management Science (205 students):
+  - Public Administration: 92
+  - Business Administration: 58
+  - Information Technology: 17
+  - Business Administraion: 12
+  - Department of public administration: 7
+  - Department of Business Administration: 5
+  - Public Health: 4
+  - Business Administrarion: 3
+  - public administrartion: 3
+  - Midiwifery: 1
+  - Pulic Administration: 1
+  - Nursin: 1
+  - Business Administaration: 1
+
+Faculty of Agricultural Sciences (46 students):
+  - Agriculture: 43
+  - Department of Agriculture: 3
+
+Faculty of Engineering (8 students):
+  - Engineering: 3
+  - Sevil Enginering: 2
+  - civil Engineerig: 1
+  - Civil Engineering: 1
+  - Civil Enginering: 1
+
+Faculty of Coputar Information  and management Science (6 students):
+  - Information Technology: 6
+
+Othar Faculty (1 students):
+  - Othar: 1
+
+--- END OF REPORT ---

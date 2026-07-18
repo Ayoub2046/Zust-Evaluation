@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.local
+dist/
+backend/.env
+backend/node_modules/
+frontend/node_modules/
+backend/audit*.js
+backend/reimport*.js
+backend/verify*.js
+backend/fix-*.js
+*.log
+.DS_Store
